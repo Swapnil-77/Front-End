@@ -1,0 +1,9 @@
+/* Pseudo Class */
+p:hover {
+    color: orange;
+}
+
+/* Pseudo Element */
+p::first-letter {
+    color: orange;
+}

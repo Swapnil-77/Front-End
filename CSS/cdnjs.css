@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    height: 70px;
+    width: 100%;
+    background-color: #222;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 40px;
+}
+
+/* Logo */
+
+.logo a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #f05a28;
+}
+
+/* Navigation links */
+
+article {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+article a {
+    color: #eee;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+article a:hover {
+    color: #f05a28;
+}
+
+/* Green status dot */
+
+article b {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    background-color: #2ecc71;
+    border-radius: 50%;
+    margin-left: 5px;
+}

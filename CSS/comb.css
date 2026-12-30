@@ -1,0 +1,19 @@
+/* Desdent CS */
+div p{
+    color: rgb(94, 94, 23);
+}
+
+/* Child CS */
+div>p{
+    background-color: rgb(226, 225, 231);
+}
+
+/* Adjacent Siblings CS */
+div+p{
+    color: rgb(22, 22, 29);
+}
+
+/* General Siblings */
+div~p{
+    background-color: rgb(206, 198, 198);
+}

@@ -1,0 +1,53 @@
+div {
+    height: 300px;
+    width: 300px;
+    background: radial-gradient(pink, purple, black);
+    animation: xyz 5s ease-in-out 4s infinite;
+    margin-top: 100px;
+}
+
+section {
+    height: 90vh;
+    width: 100%;
+    background: lightgrey;
+}
+
+@keyframes xyz {
+    0% {
+        background: linear-gradient(orange, white, green);
+        border-radius: 150px;
+        transform: rotate(45deg) scale(0.4);
+    }
+
+    20% {
+        background: linear-gradient(rgb(253, 165, 3), rgb(154, 2, 2), black);
+        border-radius: 50px;
+        transform: rotate(90deg) scale(1.4);
+        float: right;
+        margin-right: 100px;
+    }
+
+    40% {
+        background: linear-gradient(rgb(194, 249, 65), rgb(103, 244, 3), green, rgb(1, 71, 1));
+        border-radius: 70px;
+        transform: rotate(180deg);
+    }
+
+    60% {
+        background: linear-gradient(rgb(233, 99, 248), rgb(177, 2, 163), rgb(43, 4, 57));
+        border-radius: 90px;
+        transform: rotate(270deg);
+    }
+
+    80% {
+        background: linear-gradient(skyblue, blue, navy);
+        border-radius: 120px;
+        transform: rotate(320deg) scale(0.8);
+    }
+
+    100% {
+        background: linear-gradient(orange, white, green);
+        border-radius: 150px;
+        transform: rotate(360deg) scale(0.4);
+    }
+}

@@ -1,0 +1,17 @@
+div{
+    height: 400px;
+    width: 400px;
+    border-style: dotted;
+    background-color: cyan;
+    margin-top: 200px;
+    /* margin-left: 100px; */
+    padding-left: 50px;
+    padding-top: 100px;
+    border-color: blueviolet;
+    /* border-radius: 30px; */
+    border-top-left-radius: 100px;
+    border-top-right-radius: 100px;
+    color: black;
+    font-size: 50px;
+    float: right;
+}

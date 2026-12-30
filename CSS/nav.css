@@ -1,0 +1,18 @@
+nav{
+    height: 55px;
+    width: 100%;
+    background-color: rgb(23, 6, 8);
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+
+article{
+    width: 100%;
+    height: 55px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
